@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR4j0032/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4j0032/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 逃禪詞
+  date: '2015-08-25 00:47:52.807584'
+  source:
+    repository: kanripo
+    path: KR4j0032
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4j0032_000-WYG.yaml, hash: 'sha256:b3f1d5cc5579664502a8422f9d84b4e5d78e13fa38908ca08f5c6f91b9a711a7'}
+  - {seq: 1, filename: KR4j0032_001-WYG.yaml, hash: 'sha256:d2d67850f7ba41625fc70fc570a489c690e63505054c3dda5362ffc23f7cd85a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4j0032_000-WYG.markers.yaml, hash: 'sha256:f9a469376ba5839b4f15ce7e5e85181d9419092ce6720bc1a3c1bcf1dc5b4b20'}
+  - {seq: 1, role: markers, filename: assets/KR4j0032_001-WYG.markers.yaml, hash: 'sha256:3eb4aca934a1f13b7a6452b8e721dec3eaaaa1991515af0cdf43eaad7d7b8a0d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4j0032_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 454
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4j0032_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 12455
+  label: 逃禪詞
+  type: section
+  level: 1
+hash: sha256:1b8b4eabc64fbfefca6d9436bfbc4e63207e6dcf759b83c467cd0d057ad04af0
