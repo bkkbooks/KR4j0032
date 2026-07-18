@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR4j0032_000.yaml, hash: 'sha256:b501ec0cdaea2f5412699da092677d771c69478d9871ca5263727dade0be7d7a'}
   - {seq: 1, filename: KR4j0032_001.yaml, hash: 'sha256:619698cd5a54c5f3d3a3dc267f6e2295b41a15fdf906d172a601203bf93d8374'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4j0032_000.markers.yaml, hash: 'sha256:4ea24aa5a6bb32e3d01e22d412078d11d49e03ab9b119eb6a2f1a0e5a49baa29'}
-  - {seq: 1, role: markers, filename: assets/KR4j0032_001.markers.yaml, hash: 'sha256:7063929ebd2f4b8e1782bd7dc692c745e1c2f4ffd2765fd19529d50395d9fb3f'}
+  - {seq: 0, role: markers, filename: assets/KR4j0032_000.markers.yaml, hash: 'sha256:32b2893bd3f7765367470cd2bbb4e2fb9ccd78b198525382eb66047d36773db5'}
+  - {seq: 1, role: markers, filename: assets/KR4j0032_001.markers.yaml, hash: 'sha256:aa2f4e1307e7a3b84d8f8734f473145a315a237d908fe1bf704d81c66d474224'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 逃禪詞
   type: section
   level: 1
-hash: sha256:1dbdaced58b05302669b6dc8754e7a63ae9bd9c9da2b0412a0a7d68b784ff781
+hash: sha256:cfdd626d72e40d3ce6734e8f2eb9a1e84e871641b6ff5232a035fe51f12bb717
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

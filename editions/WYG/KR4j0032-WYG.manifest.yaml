@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR4j0032_000-WYG.yaml, hash: 'sha256:b3f1d5cc5579664502a8422f9d84b4e5d78e13fa38908ca08f5c6f91b9a711a7'}
   - {seq: 1, filename: KR4j0032_001-WYG.yaml, hash: 'sha256:d2d67850f7ba41625fc70fc570a489c690e63505054c3dda5362ffc23f7cd85a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4j0032_000-WYG.markers.yaml, hash: 'sha256:f9a469376ba5839b4f15ce7e5e85181d9419092ce6720bc1a3c1bcf1dc5b4b20'}
-  - {seq: 1, role: markers, filename: assets/KR4j0032_001-WYG.markers.yaml, hash: 'sha256:3eb4aca934a1f13b7a6452b8e721dec3eaaaa1991515af0cdf43eaad7d7b8a0d'}
+  - {seq: 0, role: markers, filename: assets/KR4j0032_000-WYG.markers.yaml, hash: 'sha256:122f2271f92977aae737ebefaff7e1e2dd39b9bfb77723a70fafa9af591900ff'}
+  - {seq: 1, role: markers, filename: assets/KR4j0032_001-WYG.markers.yaml, hash: 'sha256:2e8f3400778b28dee3f3f26d53875ae89750aee0365c9ec1e72764e106c05fa9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 逃禪詞
   type: section
   level: 1
-hash: sha256:1b8b4eabc64fbfefca6d9436bfbc4e63207e6dcf759b83c467cd0d057ad04af0
+hash: sha256:28b879f1145c1a4360ab506bbf3738ecddf52a9f5ced2e713ed171c4d95068d9
